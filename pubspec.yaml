@@ -1,0 +1,116 @@
+name: ch_connect
+description: An employee app for Courthouse Club Fitness
+version: 1.0.1+2
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.2
+  firebase_auth: ^5.3.0
+  firebase_core: ^3.5.0
+  flutter_riverpod: ^2.5.1
+  cloud_firestore: ^5.4.2
+  cloud_functions: ^5.2.0
+  go_router: ^14.2.7
+  flutter_svg: ^2.0.10+1
+  google_sign_in: ^6.2.1
+  flutter_signin_button: ^2.0.0
+  hugeicons: ^0.0.7
+  google_fonts: ^6.2.1
+  firebase_storage: ^12.3.2
+  cached_network_image: ^3.4.1
+  skeletonizer: ^2.1.0+1
+  image_picker: ^1.1.2
+  file_picker: ^8.1.2
+  another_flushbar: ^1.12.30
+  intl: ^0.20.2
+  url_launcher: ^6.3.1
+  shared_preferences: ^2.3.2
+  google_nav_bar: ^5.0.7
+  flutter_animate: ^4.5.0
+  flutter_staggered_grid_view: ^0.7.0
+  shimmer: ^3.0.0
+  scroll_to_index: ^3.0.1
+  dio: ^5.7.0
+  flutter_dotenv: ^5.2.1
+  flutter_spinkit: ^5.2.1
+  csv: ^6.0.0
+  video_player: ^2.9.2
+  uuid: ^4.5.1
+  infinite_scroll_pagination: ^4.1.0
+  chewie: ^1.9.0
+  flutter_quill: ^11.4.2
+  flutter_keyboard_visibility_temp_fork: ^0.1.4
+  flutter_quill_extensions: ^11.0.0
+  dart_quill_delta: ^10.8.3
+  string_similarity: ^2.1.1
+  flutter_document_reader_api: ^7.5.1093
+  #  docx_template: ^0.4.0
+  syncfusion_flutter_pdf: ^30.1.42
+  syncfusion_flutter_pdfviewer: ^30.1.42
+  just_audio: ^0.9.46
+  multi_select_flutter: ^4.1.3
+  firebase_messaging: ^15.2.4
+  firebase_in_app_messaging: ^0.8.1+4
+  image: ^4.5.4
+  lottie: ^3.3.1
+  archive: ^4.0.7
+  collection: ^1.19.0
+  googleapis: ^13.1.0
+  googleapis_auth: ^1.6.0
+  http: ^1.4.0
+  google_identity_services_web: ^0.3.3+1
+  js: ^0.7.2
+  flutter_linkify: ^6.0.0
+  html: ^0.15.6
+  equatable: ^2.0.7
+  flutter_quill_delta_from_html: ^1.5.3
+  vsc_quill_delta_to_html: ^1.0.5
+  device_info_plus: ^11.5.0
+  fl_chart: ^0.69.0
+
+dependency_overrides:
+  intl: ^0.20.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/images/default_profile.png
+    - assets/images/ch_logo_main.png
+    - assets/images/links_background.png
+    - assets/images/employee_store_logo.svg
+    - assets/images/group_fitness_logo.svg
+    - assets/images/isolved_logo.svg
+    - assets/nfl_logos/
+    - assets/images/mossa_logo.svg
+    - assets/images/motionvibe_logo.svg
+    - assets/images/ch_connect_menu_logo.png
+    - assets/images/ch_logo_only.svg
+    - assets/images/courtney_profile.png
+    - assets/images/courtney_question.png
+    - assets/images/courtney_solution.png
+    - assets/images/courtney_solution_small.png
+    - assets/images/instructor_portal_logo.svg
+    - assets/images/r30_logo.png
+    - assets/keys.env
+    - assets/lottie/empty_notifications.json
+    - assets/lottie/sleep_notification.json
+    - assets/lottie/notification.json
+    - assets/lottie/no_documents.json
+    - assets/lottie/settings_icon.json
+    - assets/lottie/loading_spinner.json
+    - assets/lottie/cc_logo_spinner.json
+    - assets/lottie/ch_logo_main.json
+    - assets/lottie/ch_logo_main_white.json
+    - assets/lottie/empty-ghost.json
